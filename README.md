@@ -9,4 +9,12 @@
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/thilaka1003-droid/DSA/tree/master/0162-find-peak-element) |
+## Two Pointers
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/thilaka1003-droid/DSA/tree/master/1768-merge-strings-alternately) |
+## String
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/thilaka1003-droid/DSA/tree/master/1768-merge-strings-alternately) |
 <!---LeetCode Topics End-->
