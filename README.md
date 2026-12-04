@@ -17,4 +17,8 @@
 |  |
 | ------- |
 | [1768-merge-strings-alternately](https://github.com/thilaka1003-droid/DSA/tree/master/1768-merge-strings-alternately) |
+## Math
+|  |
+| ------- |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/thilaka1003-droid/DSA/tree/master/2520-count-the-digits-that-divide-a-number) |
 <!---LeetCode Topics End-->
