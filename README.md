@@ -20,5 +20,6 @@
 ## Math
 |  |
 | ------- |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/thilaka1003-droid/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/thilaka1003-droid/DSA/tree/master/2520-count-the-digits-that-divide-a-number) |
 <!---LeetCode Topics End-->
