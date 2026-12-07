@@ -18,6 +18,7 @@
 ## String
 |  |
 | ------- |
+| [0409-longest-palindrome](https://github.com/thilaka1003-droid/DSA/tree/master/0409-longest-palindrome) |
 | [1768-merge-strings-alternately](https://github.com/thilaka1003-droid/DSA/tree/master/1768-merge-strings-alternately) |
 ## Math
 |  |
@@ -28,4 +29,12 @@
 |  |
 | ------- |
 | [0922-sort-array-by-parity-ii](https://github.com/thilaka1003-droid/DSA/tree/master/0922-sort-array-by-parity-ii) |
+## Hash Table
+|  |
+| ------- |
+| [0409-longest-palindrome](https://github.com/thilaka1003-droid/DSA/tree/master/0409-longest-palindrome) |
+## Greedy
+|  |
+| ------- |
+| [0409-longest-palindrome](https://github.com/thilaka1003-droid/DSA/tree/master/0409-longest-palindrome) |
 <!---LeetCode Topics End-->
