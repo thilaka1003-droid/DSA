@@ -13,12 +13,12 @@ public:
                 st.pop();
             }
         }
-            while(!st.empty()){
-                ans=ans+st.top();
+        while(!st.empty()){
+
+            ans+=st.top();
             st.pop();
-                
-            }
-            reverse(ans.begin(),ans.end());
+        }
+        reverse(ans.begin(), ans.end());
             return ans;
             
             
