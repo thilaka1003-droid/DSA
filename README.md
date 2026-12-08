@@ -20,6 +20,7 @@
 | ------- |
 | [0409-longest-palindrome](https://github.com/thilaka1003-droid/DSA/tree/master/0409-longest-palindrome) |
 | [1768-merge-strings-alternately](https://github.com/thilaka1003-droid/DSA/tree/master/1768-merge-strings-alternately) |
+| [3174-clear-digits](https://github.com/thilaka1003-droid/DSA/tree/master/3174-clear-digits) |
 ## Math
 |  |
 | ------- |
@@ -37,4 +38,12 @@
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/thilaka1003-droid/DSA/tree/master/0409-longest-palindrome) |
+## Stack
+|  |
+| ------- |
+| [3174-clear-digits](https://github.com/thilaka1003-droid/DSA/tree/master/3174-clear-digits) |
+## Simulation
+|  |
+| ------- |
+| [3174-clear-digits](https://github.com/thilaka1003-droid/DSA/tree/master/3174-clear-digits) |
 <!---LeetCode Topics End-->
